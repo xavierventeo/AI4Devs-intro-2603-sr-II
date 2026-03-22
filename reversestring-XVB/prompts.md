@@ -52,3 +52,30 @@ Añade una mejora de UX al código existente respetando la misma estructura (ind
 - Explica los cambios aplicados en el código
 - Muestra los cambios de la mejora que has aplicado
 - Genera los ficheros con el código original incluyendo los cambios de la mejora que has aplicado   
+
+# Prompt 3: Same session and context. Real time reverse string
+
+Añade una nueva funcionalidad al código existente respetando la estructura actual (index.html y script.js) y manteniendo el código simple y mantenible.
+
+## Nuevo requisito:
+- La cadena invertida debe actualizarse en tiempo real, sin depender del botón.
+
+## Comportamiento esperado:
+- Escuchar los cambios en el campo de texto usando el evento input.
+- Cada vez que el usuario escriba o borre texto:
+    - Actualizar automáticamente la cadena invertida.
+    - Mostrar el resultado de forma inmediata en la zona de resultados.
+- El botón puede mantenerse en la interfaz, aunque no sea necesario para ejecutar la funcionalidad reverse string.
+- Revisa el copy "Introduce un texto y pulsa el botón para ver la cadena al revés." en base al comportamiento final
+
+## Validación:
+
+- Si el input está vacío, mostrar el mensaje de validación en lugar del resultado.
+
+## Restricciones:
+- Utiliza sólo Javascript, no utilices frameworks existentes
+
+## Resultado:
+- Explica los cambios aplicados en el código
+- Muestra los cambios de la mejora que has aplicado
+- Genera los ficheros con el código original incluyendo los cambios de la mejora que has aplicado
