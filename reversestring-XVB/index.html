@@ -75,6 +75,10 @@
       background: #1f2937;
     }
 
+    .hidden {
+      display: none;
+    }
+
     .result {
       margin-top: 20px;
       padding: 16px;
@@ -98,7 +102,7 @@
     <label for="text-input">Cadena de texto</label>
     <input id="text-input" type="text" placeholder="Ejemplo: AI4Devs">
 
-    <button id="reverse-button" type="button">Invertir texto</button>
+    <button id="reverse-button" class="hidden" type="button">Invertir texto</button>
 
     <section class="result" aria-live="polite">
       <strong>Resultado</strong>

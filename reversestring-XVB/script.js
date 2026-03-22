@@ -1,9 +1,17 @@
 const textInput = document.getElementById('text-input');
 const reverseButton = document.getElementById('reverse-button');
 const resultMessage = document.getElementById('result-message');
+const minimumLengthToShowButton = 3;
 
 function reverseString(text) {
   return text.split('').reverse().join('');
+}
+
+function updateButtonVisibility() {
+  const inputLength = textInput.value.trim().length;
+  const shouldShowButton = inputLength > minimumLengthToShowButton;
+
+  reverseButton.classList.toggle('hidden', !shouldShowButton);
 }
 
 function showResult() {
@@ -17,4 +25,7 @@ function showResult() {
   resultMessage.textContent = reverseString(inputValue);
 }
 
+textInput.addEventListener('input', updateButtonVisibility);
 reverseButton.addEventListener('click', showResult);
+
+updateButtonVisibility();

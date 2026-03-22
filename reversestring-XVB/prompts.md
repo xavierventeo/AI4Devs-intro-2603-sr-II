@@ -29,3 +29,26 @@ Crear una página web con lógica en JavaScript que invierta el orden de una cad
 - Utiliza como estructura de ficheros la semilla HTML + JS que te proporciono dentro de la carpeta template del repositorio de GitHub https://github.com/xavierventeo/AI4Devs-intro-2603-sr-II/tree/main/template
 - No inventes una estructura nueva.
 - Trabaja sobre esa base respetando nombres de archivos y organización.
+
+
+# Prompt 2: Same session and context. Show button when there are more than 3 characters
+
+Añade una mejora de UX al código existente respetando la misma estructura (index.html y script.js) y manteniendo el código simple y mantenible.
+
+## Nuevo requisito:
+- El botón solo debe mostrarse cuando el usuario haya introducido más de 3 caracteres en el campo de texto.
+- Si hay 3 o menos caracteres, el botón debe estar oculto.
+
+## Comportamiento esperado:
+- Detectar cambios en el input en tiempo real.
+- Mostrar el botón cuando length > 3.
+- Ocultar el botón cuando length <= 3.-
+- No romper la funcionalidad existente (invertir texto y validación).
+
+## Restricciones:
+- Utiliza sólo Javascript, no utilices frameworks existentes
+
+## Resultado:
+- Explica los cambios aplicados en el código
+- Muestra los cambios de la mejora que has aplicado
+- Genera los ficheros con el código original incluyendo los cambios de la mejora que has aplicado   
