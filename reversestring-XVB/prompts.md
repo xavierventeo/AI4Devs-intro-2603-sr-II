@@ -79,3 +79,14 @@ Añade una nueva funcionalidad al código existente respetando la estructura act
 - Explica los cambios aplicados en el código
 - Muestra los cambios de la mejora que has aplicado
 - Genera los ficheros con el código original incluyendo los cambios de la mejora que has aplicado
+
+# Prompt 4: Same session and context: Extract css from index.html
+
+Desacopla los estilos css del fichero index.html
+
+Este cambio no debe afectar al comportamiento de la página web
+
+## Resultado:
+- Explica los cambios aplicados en el código
+- Muestra los cambios de la mejora que has aplicado
+- Genera los ficheros con el código original incluyendo los cambios de la mejora que has aplicado
